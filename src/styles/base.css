@@ -1,0 +1,5 @@
+/* Design tokens, reset and typography */
+:root{--ivory:#f8f4ec;--surface:#fffdf9;--beige:#e8ddca;--line:#e3d9c6;--walnut:#4a3427;--ink:#3b2a20;--muted:#7a695a;--sage:#5d7356;--sage-d:#4c6046;--sage-l:#e6ece1;--red:#a8322a;--red-l:#fbeae7;--amber:#7a5710;--amber-l:#fdf5df;--serif:"Iowan Old Style","Palatino Linotype",Georgia,serif;--shadow:0 1px 2px rgba(59,42,32,.06),0 6px 18px rgba(59,42,32,.06)}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--ivory);color:var(--ink);font:15px/1.5 "Segoe UI",system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{margin:0;font-family:var(--serif);font-weight:600}

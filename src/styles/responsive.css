@@ -1,0 +1,5 @@
+/* Tablet and mobile adjustments */
+@media(max-width:1200px){.workspace{grid-template-columns:300px minmax(0,1fr)}.side-r{grid-column:1/-1;grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}}
+@media(max-width:820px){.workspace{grid-template-columns:1fr;padding:14px}.stage{order:-1}.brand small{display:none}.in{padding:10px 14px}.hint.touch{display:block}.hint.mouse{display:none}}
+@media(max-width:600px){button,input[type=number],select{height:44px}.in{flex-wrap:nowrap;gap:8px}.in button{padding:0 10px}#saved{min-width:0;font-size:12px}.brand h1{font-size:19px}.in .btn-t{display:none}#pop .g{grid-template-columns:repeat(3,1fr)}#pop .g input,#pop .g select{height:40px;padding:0 6px}#pop .acts{position:sticky;bottom:-14px;margin:10px -14px -14px;padding:10px 14px;background:var(--surface);border-top:1px solid var(--line)}#opts{grid-template-columns:repeat(3,1fr)}
+ #pop{position:fixed!important;left:0!important;right:0;bottom:0;top:auto!important;width:auto;max-height:58vh;border-radius:16px 16px 0 0;z-index:5}}

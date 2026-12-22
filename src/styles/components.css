@@ -1,0 +1,36 @@
+/* Controls, canvas, messages, edit panel, dialog */
+.f{display:block;font-size:12px;color:var(--muted);font-weight:600}.f input,.f select{display:block;width:100%;margin-top:4px}
+button,input,select{font:inherit;color:var(--ink)}
+input[type=number],select{height:38px;padding:0 10px;background:#fff;border:1px solid #cdbfa6;border-radius:8px}
+input[type=number],select{border-color:#cfc2aa}input[type=number]:hover,select:hover{border-color:#b3a285}
+input[type=color]{width:100%;height:38px;margin-top:4px;padding:2px;border:1px solid #cfc2aa;border-radius:8px;background:#fff}
+button{height:38px;padding:0 14px;border-radius:8px;border:1px solid #cfc2aa;background:#fff;font-weight:600;font-size:14px;cursor:pointer;transition:background .15s,border-color .15s}
+button:hover:not(:disabled){background:var(--beige)}button:disabled{opacity:.6;cursor:wait}
+button.primary{background:var(--sage);border-color:var(--sage);color:#fff}button.primary:hover:not(:disabled){background:var(--sage-d)}
+button.ghost{border-color:transparent;background:transparent}button.ghost:hover:not(:disabled){background:var(--beige)}
+button.wide{width:100%}button.danger,#pop button[data-a=del]{color:var(--red)}
+:focus-visible{outline:3px solid #9db596;outline-offset:2px}
+.row{display:flex;gap:8px}.row>*{flex:1}.row select{min-width:0}
+.chip{margin-top:10px;padding:8px 10px;border-radius:8px;background:var(--sage-l);color:var(--sage-d);font-size:13px;font-weight:600}
+.muted{color:var(--muted);font-size:13px;margin:0}
+.toggle{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted);cursor:pointer}.toggle input{width:16px;height:16px;accent-color:var(--sage)}
+.toolbar{display:flex;gap:16px;flex-wrap:wrap}
+#msg{margin-bottom:10px;padding:9px 12px;border-radius:8px;font-size:14px;font-weight:600}#msg:empty{display:none}#msg.bad{background:var(--red-l);color:var(--red);border:1px solid #e6b9b4}#msg.ok{background:var(--sage-l);color:var(--sage-d);border:1px solid #c7d4c1}
+#wrap{position:relative;border-radius:10px;overflow:visible}canvas{display:block;width:100%;border-radius:10px;background:var(--ivory);border:1px solid var(--line)}#plan{touch-action:none;cursor:grab}
+#empty{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:24px;pointer-events:none}#empty div{max-width:260px;padding:16px 18px;background:rgba(255,253,249,.94);border:1px dashed #cfc2aa;border-radius:12px;color:var(--muted)}#empty b{display:block;color:var(--ink);font-family:var(--serif);font-size:17px;margin-bottom:4px}
+.hint{margin:10px 0 0;font-size:12px;color:var(--muted)}.hint.touch{display:none}
+#opts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}#opts:empty{display:none}#opts p{grid-column:1/-1}
+#opts button{height:auto;padding:6px;font-size:12px;line-height:1.3;text-align:center}#opts button.on{border:2px solid var(--sage);background:var(--sage-l)}#opts svg{width:100%;height:56px;display:block;margin-bottom:4px}
+details{margin-top:12px;font-size:13px;color:var(--muted)}summary{cursor:pointer;font-weight:600}details button{margin-top:8px}
+.err,.tip{border-radius:10px;padding:10px 12px;margin-top:10px;font-size:14px}.err b,.tip b{display:block;margin-bottom:2px}.err ul,.tip ul{margin:4px 0 0;padding-left:18px}
+.err{border:1px solid #e6b9b4;border-left:4px solid var(--red);background:var(--red-l);color:#7d241d}.tip{border:1px dashed #d9bd7a;background:var(--amber-l);color:var(--amber)}
+#report p{margin:0}#report .okline{color:var(--sage-d);font-weight:600}
+#pop{position:absolute;z-index:3;width:260px;max-height:100%;overflow:auto;padding:14px;background:var(--surface);border:1px solid #cfc2aa;border-radius:12px;box-shadow:0 12px 32px rgba(59,42,32,.22)}
+#pop>b{display:block;font:600 17px var(--serif)}#pop h3{margin:12px 0 6px;font:700 11px "Segoe UI",system-ui,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--sage-d)}
+#pop .g{display:grid;grid-template-columns:1fr 1fr;gap:8px}#pop .g label{display:block;font-size:12px;color:var(--muted);font-weight:600}#pop .g input,#pop .g select{width:100%;margin:4px 0 0}
+#pop .acts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}#pop .acts button{padding:0 8px}
+.modal{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:20px;background:rgba(59,42,32,.45)}
+.dialog{width:min(380px,100%);padding:22px;background:var(--surface);border-radius:14px;box-shadow:0 20px 50px rgba(59,42,32,.35)}.dialog h2{font-size:20px;margin-bottom:6px}.dialog p{margin:0 0 18px;color:var(--muted)}
+.dialog .row{justify-content:flex-end}.dialog .row>*{flex:0 0 auto}
+
+.nav{display:contents}
